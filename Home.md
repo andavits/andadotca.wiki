@@ -1,6 +1,6 @@
 Welcome to the andadotca wiki!  
 
-This was my personal site from 1996-2004. **anda.ca** with email anda@anda.ca. It was hosted on a www.codefusion.com servers, which was a Microsoft Solutions Provider. The backend used ASPs fro general scripting and to connect to mySql databases. My site had simple ASP forms which updated on server every submit, as well as some vbScript and DHTML, JavaScript, Java and Flash. 
+This was my personal site from 1996-2004. **anda.ca** with email anda@anda.ca. It was hosted on company servers, which was a Microsoft Solutions Provider. The backend used ASPs for general scripting and to connect to mySql databases. My site had simple ASP forms which updated on server every submit, as well as some VBScript and DHTML, JavaScript, Java and Flash. 
 
 Purpose of this site:  
 This was my sandbox site in 90s, on which I tried all the new technologies at the time. As with sandboxes, they tend to be personal interests in terms of content. Currently, it's a _beautiful antique site_ that people can download for interest sake. (download button on root directory, "andadotca")
